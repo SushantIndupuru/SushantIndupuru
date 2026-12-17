@@ -15,4 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ### I build robots
-FTC Team #14259
+FTC Team #14259 alum
+Vex team 1000A
